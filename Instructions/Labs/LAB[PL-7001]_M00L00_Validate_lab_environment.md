@@ -13,7 +13,7 @@ lab:
 # Practice Lab 0 - Validate lab environment
 
 > [!IMPORTANT]
-> This lab provides you with a Microsoft 365 tenant and licenses for the Power Platform applications you will be using in this course. You will only be provided with one tenant for the practice labs in this course. The settings and actions you take within this tenant do not roll-back or reset, whereas the virtual machine you are provided with does reset each time you close the lab session. Please be aware that Microsoft 365 and Power Platform are evolving all the time. The instructions in this document may be different from what you experience in your actual tenant. It is also possible to experience a delay of several minutes before the virtual machine has network connectivity to begin the labs.
+> In a hosted lab, use the Microsoft 365 account and tenant provided by your Authorized Lab Host. Changes in the tenant persist even if the virtual machine resets. If you're working independently, use an approved training tenant and a work or school account with OneDrive for Business, SharePoint, Teams, and [Power Apps licensing for Dataverse-backed apps](https://learn.microsoft.com/power-platform/admin/pricing-billing-skus). Creating a Trial environment doesn't grant these services or licenses.
 
 ## WWL Tenants - Terms of Use
 
@@ -27,37 +27,26 @@ Tenants must not be converted to a paid subscription. Tenants obtained as a part
 
 In this exercise, you will verify that you can access Power Apps.
 
-### Task 1.1 – Sign in to Power Apps
+### Task 1.1 – Select or create a lab environment
 
-1. Verify that you have your **Microsoft 365 credentials** from the Authorized Lab Host available. The credentials will be in the **Resources** tab.
+Use the dedicated environment supplied by your lab host or administrator if it is **Ready**, has Dataverse, and allows you to create tables and other lab resources. It may be named **Dev One**. If its type is **Developer**, use it only if it is a **Managed Environment** and your lab account has the licenses needed to run the apps. Don't use the tenant's default or a production environment.
 
-1. In a new browser tab, navigate to `https://powerapps.microsoft.com`
+For either setup path, if **Block unmanaged customizations** is enabled, ask your lab host or administrator for a suitable lab environment rather than changing organization policy.
 
-1. Select **Sign in**.
+If you have a suitable environment, skip to Task 1.2. Otherwise, use a work or school account with a [qualifying license](https://learn.microsoft.com/power-platform/admin/create-environment#who-can-create-environments) in a tenant that permits standard Trial creation. If you can't create a Trial, ask your lab host or administrator to provide a lab environment.
 
-1. Enter the email address provided by the Authorized Lab Host.
+1. In the [Power Platform admin center](https://admin.powerplatform.microsoft.com/manage/environments), select **New**. Set **Type** to **Trial**, choose a **Macro Region Geography**, and enter `PL-7001 labs` or another unique name.
+1. Expand **Change default settings**. Leave **Make this a Managed Environment** set to **No**, set **Add a Dataverse data store?** to **Yes**, and select **Next**.
+1. Choose a language and currency. Select the **Security group** specified by your administrator, or **None** if permitted in your training tenant. Leave **Deploy sample apps and data?** set to **No**, then select **Save**.
+1. Wait until the environment is **Ready** and shows **Dataverse: Yes**. A [standard Trial](https://learn.microsoft.com/power-platform/admin/trial-environments) lasts 30 days.
 
-1. Select **Next**.
+### Task 1.2 – Sign in to the maker portal
 
-1. Enter the password provided by the Authorized Lab Host.
+1. Open the [Power Apps maker portal](https://make.powerapps.com) and sign in with your lab account. For hosted labs, find the credentials in the **Resources** tab.
+1. If this is your first sign-in, follow the **Get started** prompts.
+1. In the environment selector in the upper-right corner, select the environment you confirmed or created in Task 1.1. Use this same **lab environment** throughout the course.
 
-1. Select **Sign in**.
-
-1. Optionally, select **Yes** to stay signed in.
-
-1. If prompted to **Sign into Microsoft Edge**, select **No, thanks**.
-
-1. If prompted for contact information, leave the Country/region as the default value and enter `0123456789` for Phone number and select **Submit**.
-
-1. If the **Welcome to Power Apps** screen appears, leave the **Country/region** set to United States, and then select **Get started**.
-
-1. At the top right of the screen, verify that the **Environment** is set to **Dev One**. This is where you will be working for the entirety of this lab. If it is not, select the **Dev One** environment.
-
-    ![Environment selector.](../media/select-dev-one-environment.png)
-
-1. Close the **Select environment** pane.
-
-### Task 1.2 – Update browser
+### Task 1.3 – Update browser
 
 Applying the latest updates to the browser prevents issues in the next lab when building apps.
 

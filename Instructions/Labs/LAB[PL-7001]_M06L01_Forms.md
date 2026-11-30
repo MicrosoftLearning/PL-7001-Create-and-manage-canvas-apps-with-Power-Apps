@@ -43,7 +43,7 @@ In this lab you will use forms to create and edit records in a data source.
 
 1. Navigate to the Power Apps Maker portal `https://make.powerapps.com`
 
-1. Make sure you are in the **Dev One** environment.
+1. Make sure you are in the **lab environment** you selected in Lab 0.
 
 1. Select **Apps** from the left navigation menu.
 
