@@ -36,9 +36,11 @@ In this lab you will manage your canvas app.
 
 ### Task 1.1 - Share the Booking Request app
 
+> Complete this task only in the tenant provided by your Authorized Lab Host. If you're working independently, continue to Task 1.2.
+
 1. Navigate to the Power Apps Maker portal `https://make.powerapps.com`
 
-1. Make sure you are in the **Dev One** environment.
+1. Make sure you are in the **lab environment** you selected in Lab 0.
 
 1. Select **Apps** from the left navigation menu.
 
@@ -74,7 +76,7 @@ In this lab you will manage your canvas app.
 
 1. Navigate to the Power Apps Maker portal `https://make.powerapps.com`
 
-1. Make sure you are in the **Dev One** environment.
+1. Make sure you are in the **lab environment** you selected in Lab 0.
 
 1. Select **Apps** from the left navigation menu.
 
